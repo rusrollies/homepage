@@ -2,6 +2,6 @@ a { color:#5D5D9E; }
 a:visited { color:#5D5D9E; } 
 a:active { color:#5C615E; } 
 a:hover { color:#B2B3B4; } 
-body { background-color:#FFFFFF; padding:0;  margin: 0; }
+body { background-color:#000000; padding:0;  margin: 0; }
 .textstyle1 { text-align:left; }
-#img_26be2b { vertical-align: bottom; position:relative; display: inline-block; width:90%; background:none; height:auto;  }
+#img_e4bf9ac { position:absolute; left:38%; top:29%; width:12%; background:none; height:auto;  }
